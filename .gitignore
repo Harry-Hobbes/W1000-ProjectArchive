@@ -1,0 +1,14 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Microsoft Office temporary and lock files
+~$*
+*.tmp
+
+# Editor and IDE files
+.vscode/
+.idea/
+.vs/
+*.swp
